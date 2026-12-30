@@ -9,13 +9,13 @@
 | P1 | Security operations professional | Filtering tenders, checking bills | 30 Dec 2026, 30 minutes |
 | P2 | Business founder | Organising leads | 30 Dec 2026, 40 minutes |
 | P3 | Founder who manages events | Reading event files, checking vendor bills | 30 Dec 2026, 90 minutes |
-| P4 | CFO of a group of companies | Approving vendor bills | TODO |
+| P4 | CFO of a group of companies | Approving vendor bills | TODO, confirm how and when these answers were collected |
 
 The conversations with P1, P2 and P3 were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All four agreed to be quoted anonymously. I typed the quotes, so any spelling mistakes are mine.
 
 I later sent P1, P2 and P3 a written summary of their answers, and all three confirmed it.
 
-**How I know them:** P1 and P2 are family members, and P3 is a close friend. P4: TODO. I chose people I could reach quickly who do this kind of work themselves.
+**How I know them:** P1 and P2 are family members, and P3 is a close friend. P4 works in a business I run. I chose people I could reach quickly who do this kind of work themselves.
 
 ## Topics I covered
 
@@ -110,7 +110,7 @@ Each person also got one question about their own work.
 
 ## Limits of this research
 
-- I know P1, P2 and P3 personally, so they may have been kinder or less critical than strangers would be. The next round should be with finance managers I don't know.
+- I know all four, and P4 works for a business I run, so they may have been kinder or less critical than strangers would be. The next round should be with finance managers I don't know.
 - Four people is a small sample, and their answers were short.
 - Only P4 works in finance full-time. P2 talked about leads, not invoices.
 - P3 has paid a bill twice and P4 never has, so I can't say how common duplicate payments are.
