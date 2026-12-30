@@ -12,7 +12,7 @@
 
 These were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All three agreed to be quoted anonymously. I typed the quotes, so any spelling mistakes are mine.
 
-I typed them up myself, and the participants haven't reviewed the written version yet.
+I later sent each person a written summary of their answers, and all three confirmed it.
 
 **How I know them:** P1 and P2 are family members, and P3 is a close friend. I chose people I could reach quickly who do this kind of work themselves.
 
