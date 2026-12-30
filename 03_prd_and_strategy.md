@@ -14,12 +14,11 @@
 
 | Evidence | What it supports |
 |---|---|
-| P1, P2 and P3 limit what AI can decide or access, and P4's bills go to final approval | A person approves every bill, and the copilot can't pay |
-| P1 wants to see "calculations and logic". P4, a CFO, wants the logic, taxes and final calculations | Source lines and the sum behind each total |
-| P3 paid twice after a date error. P4 never has | Checking each bill against earlier payments, though I can't say how common the problem is |
-| P4 wants a second approval above 10k | A limit that each reviewer sets for themselves |
+| All three people keep the final decision or limit what AI can access | A person approves every bill, and the copilot can't pay |
+| P1 wants to see "calculations and logic" | Source lines and the sum behind each total |
+| P3 paid twice after a date error | Checking each bill against earlier payments |
 
-Nobody described giving up on an AI tool, so the link to the Week 3 drop-off is still untested.
+Nobody was asked why people stop by Week 3, so that link is still untested.
 
 ## Sprint scope: 3 features in 4 weeks
 
@@ -83,6 +82,5 @@ Matching the quantity alone would pass this bill. Checking the rate shows it is 
 
 ## Known limits
 
-- It doesn't check supplier names or taxes. P4 named both, so they're the first checks I'd add next.
 - Duplicate detection compares supplier, order, date and amount. It misses a repeat bill if any of those change.
 - The prototype uses mocked document reading, so it says nothing about real extraction accuracy.
