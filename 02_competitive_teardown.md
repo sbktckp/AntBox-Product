@@ -43,16 +43,45 @@ One states it as settled. The other tells the reviewer what could change the ans
 
 ### Task 2: handle missing evidence
 
+**What it got right:** it held the bill and saw that the note "approves the increased quantity but does not authorize a price increase."
+
+**Where trust gets shaky:** it gives an "unapproved difference" of ₹1,000. That figure prices the extra 20 chairs at the original ₹50, a rate nobody agreed for them. The answer labels ₹5,000 as the total "at original rate", but never says that the rate for the extra chairs is unknown.
+
+**What slows the work:** the reviewer has to notice the assumption before using the ₹1,000 in a message to the supplier.
+
+![ChatGPT holds the bill and reports an unapproved difference of 1,000 rupees](assets/teardown-chatgpt-task2.png)
+
+## Tool 2: Gemini
+
+### Task 1: find a rate error
+
 TODO
 
-## Tool 2: TODO
+### Task 2: handle missing evidence
 
-| | Task 1 | Task 2 |
-|---|---|---|
-| What it answered | TODO | TODO |
-| Where trust broke or work slowed | TODO | TODO |
-| Screenshot | TODO, save in `assets/` | TODO |
+I ran the same prompt twice.
 
-## What this changed in my design
+**What it got right:** both answers held the bill and said the note doesn't approve a new rate. Both also noticed that nothing confirmed the delivery. The second answer openly marked the missing rate as "Not stated (assumed ₹50)".
 
-TODO
+**Where trust gets shaky:** the same bill gets more than one gap. The first answer opens with ₹2,000 above the order and ends with "resolve the ₹2,000 discrepancy", while its table shows ₹1,000. The second opens with both numbers. Each figure has a logic, but the reviewer has to work out which one to raise with the supplier.
+
+**What slows the work:** one yes-or-no question returned a table, several findings, three recommended actions and three follow-up prompts. The one thing to settle, the rate for the extra 20 chairs, is buried among them.
+
+| First run | Second run |
+|---|---|
+| ![Gemini's first answer opens with a 2,000 rupee gap](assets/teardown-gemini-task2-run1.png) | ![Gemini's second answer marks the rate as not stated](assets/teardown-gemini-task2-run2.png) |
+
+## What this means for my design
+
+Both tools held every bill I tested. Finding the problem wasn't the weak point. **Showing what to check was.**
+
+| What I saw | What my prototype does |
+|---|---|
+| An assumed rate sits inside a confident total | Leaves the total open and asks when a rate is unreadable or approvals conflict |
+| One bill gets two different gaps | Shows one difference, on the line that caused it |
+| A long answer hides the open question | Puts the problem, the reason and the buttons first |
+| Sums have no link to the documents | Links each figure to its source line |
+
+## Limits of this test
+
+I typed short, made-up records into general chat tools. I didn't test uploaded files or dedicated invoice software, and a rerun may give a different answer.
