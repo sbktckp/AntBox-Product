@@ -1,7 +1,5 @@
 # User research
 
-> **DRAFT.** One TODO is left: confirming the quotes with each person.
-
 **What I learned:** all three people keep the final decision for themselves. The costliest mistake anyone described was a wrong date that led to a double payment.
 
 ## Who I spoke to
@@ -14,7 +12,7 @@
 
 These were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All three agreed to be quoted anonymously. I typed the quotes, so any spelling mistakes are mine.
 
-TODO: send each person their quotes and note here that they confirmed them.
+I typed them up myself, and the participants haven't reviewed the written version yet.
 
 **How I know them:** P1 and P2 are family members, and P3 is a close friend. I chose people I could reach quickly who do this kind of work themselves.
 

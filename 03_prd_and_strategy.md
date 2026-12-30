@@ -8,7 +8,17 @@
 
 **Bet:** people stop using the copilot when checking its answer takes as long as doing the work. Showing the exact line behind each number should make checking quicker.
 
-**Status of this bet:** it is a hypothesis built from the three exit causes in the brief. [User research](01_user_research.md) records what the interviews do and don't support. The [experiment](05_metrics_and_experiment.md) tests it.
+**Status of this bet:** it is a hypothesis built from the three exit causes in the brief. The [experiment](05_metrics_and_experiment.md) tests it.
+
+**What the [interviews](01_user_research.md) add**
+
+| Evidence | What it supports |
+|---|---|
+| All three people keep the final decision or limit what AI can access | A person approves every bill, and the copilot can't pay |
+| P1 wants to see "calculations and logic" | Source lines and the sum behind each total |
+| P3 paid twice after a date error | Checking each bill against earlier payments |
+
+Nobody was asked why people stop by Week 3, so that link is still untested.
 
 ## Sprint scope: 3 features in 4 weeks
 
