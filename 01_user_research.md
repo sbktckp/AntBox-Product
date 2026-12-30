@@ -1,18 +1,18 @@
 # User research
 
-> **DRAFT. Not ready to submit.** When and how these answers were collected still needs confirming, along with the other TODO items below.
+> **DRAFT. Not ready to submit.** The call dates and the TODO items below still need confirming.
 
 **What I learned:** all three people keep the final decision for themselves. The costliest mistake anyone described was a wrong date that led to a double payment.
 
 ## Who I spoke to
 
-| ID | Role | Task discussed | Date, length and format |
+| ID | Role | Task discussed | Call |
 |---|---|---|---|
-| P1 | Security operations professional | Filtering tenders, checking bills | TODO |
-| P2 | Business founder | Organising leads | TODO |
-| P3 | Founder who manages events | Reading event files, checking vendor bills | TODO |
+| P1 | Security operations professional | Filtering tenders, checking bills | 30 Dec 2026, 30 minutes |
+| P2 | Business founder | Organising leads | 30 Dec 2026, 40 minutes |
+| P3 | Founder who manages events | Reading event files, checking vendor bills | 30 Dec 2026, 90 minutes |
 
-All three agreed to be quoted anonymously. Quotes keep their original wording and spelling.
+These were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All three agreed to be quoted anonymously. The quotes come from my typed notes, so any spelling mistakes are mine.
 
 TODO: say how you know each person, including any relatives or friends.
 
