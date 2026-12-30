@@ -14,6 +14,16 @@ My notes from the first conversations were lost, so I called each person again. 
 
 TODO: say how you know each person, including any relatives or friends.
 
+## Questions I asked
+
+1. Which repetitive task did you last handle yourself? Take me through it.
+2. When was a record wrong or incomplete? How did you find out, and what did it cost you?
+3. What do you always check again, and why?
+4. Have you used AI for work? What did you still check yourself?
+5. What would you need to see before accepting an answer the AI had prepared?
+
+TODO: change this list to match what you really asked.
+
 ## P1
 
 **Last time they did the task:** TODO

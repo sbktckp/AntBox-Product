@@ -1,7 +1,5 @@
 # PRD and strategy
 
-> **DRAFT.** Replace each TODO with evidence from the interviews, and check that you agree with every choice.
-
 ## Focus
 
 **Segment:** finance or operations managers at small and mid-sized businesses who check supplier bills against orders and later changes.
@@ -10,7 +8,7 @@
 
 **Bet:** people stop using the copilot when checking its answer takes as long as doing the work. Showing the exact line behind each number should make checking quicker.
 
-**User evidence:** TODO
+**Status of this bet:** it is a hypothesis built from the three exit causes in the brief. [User research](01_user_research.md) records what the interviews do and don't support. The [experiment](05_metrics_and_experiment.md) tests it.
 
 ## Sprint scope: 3 features in 4 weeks
 
@@ -19,6 +17,18 @@
 | **1. Source lines** (weeks 1 and 2) | Extract quantity, rate and source location. Leave unreadable fields empty | Show order and receipt lines beside the bill. Open with a sample bill |
 | **2. Review queue** (week 3) | Check totals. Flag rate conflicts and possible duplicates | Let reviewers open evidence, correct a value or hold one bill |
 | **3. Decision log** (week 4) | Replay test cases. Confirm corrections stay on one bill | Save the suggestion, change, reason, reviewer and time |
+
+**How each feature answers an exit cause**
+
+| Exit cause in the brief | Feature | How it helps |
+|---|---|---|
+| One confident mistake ends trust | Review queue | The copilot asks when a rate is unreadable or approvals conflict, instead of guessing |
+| Nobody knows when to check | Source lines | The disputed line sits beside the order that contradicts it, so the reviewer checks one line |
+| Value comes too slowly | Source lines, with a sample bill | The first result needs no upload or connection |
+
+The decision log supports all three by keeping the evidence behind each choice.
+
+**The trade-off I'm accepting:** a person approves every bill, so this sprint saves less time than full automation would. I'm choosing fewer costly mistakes over maximum speed.
 
 ## Anti-roadmap: 4 features I cut
 
@@ -37,6 +47,15 @@
 | **Sources conflict:** two approvals give different rates | Show both approvals and suggest neither | "The rates disagree. Two approvals give different rates for the same order. Which one covers this bill?" | Hold the bill while others move ahead | Approval chosen |
 | **User overrides the AI:** the reviewer says a higher amount was approved | Ask for a reason and keep the original suggestion | "Who approved the different amount?" | Reopen the bill, which clears the correction | Original suggestion, new decision and reason |
 | **High-stakes action:** approving above the reviewer's limit | Second confirmation that repeats the amount and supplier | "Approve ₹6,000 to Anand Furniture Hire? This is above your ₹5,000 limit. The copilot can't pay it." | Go back. A person still releases payment | Final approval and time |
+
+### Two more cases
+
+These are designed but not in the prototype.
+
+| Situation | UX pattern | Exact microcopy | Fallback | Signal captured |
+|---|---|---|---|---|
+| **Slow response:** the check takes longer than 8 seconds | Show the bill straight away and finish the check in the background | "This is taking longer than usual. You can start another bill, and I'll mark this one when it's checked." | Review by hand, or retry | Wait time, and whether the reviewer left, retried or went manual |
+| **Missing data:** no delivery receipt is attached | Name the missing document and hold only this bill | "I can't find a delivery receipt for this order. Add it, or ask someone to confirm what arrived." | Attach the receipt, assign a follow-up or hold | Document type missing, supplier and time to resolve |
 
 ## Worked example (made up)
 

@@ -13,7 +13,7 @@ A take-home assignment for the AntBox Product Intern role: why teams stop trusti
 3. [PRD and strategy](03_prd_and_strategy.md)
 5. [Metrics and experiment](05_metrics_and_experiment.md)
 
-File 04 (usability testing) is a stretch item and isn't included.
+File 04 (usability testing, a stretch item) is still in progress.
 
 ## What to click in the demo
 
