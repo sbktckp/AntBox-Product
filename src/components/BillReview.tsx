@@ -96,11 +96,16 @@ export function BillReview({ bill }: { bill: Bill }) {
 
             {!outcome && !ask && r.status === "unreadable" && (
               <form className="answer" onSubmit={(e) => { e.preventDefault(); correct({ billedRate: Number(rate) }, `Entered a rate of ${rupees(Number(rate))}`, "asked"); }}>
-                <label htmlFor="rate">What rate does the bill charge for each banner?</label>
+                <ul className="readable">
+                  <li><b>I can read</b> {r.billed[0].qty} banners</li>
+                  <li><b>I can’t read</b> the price of each banner, or the total</li>
+                </ul>
+                <label htmlFor="rate">If you have a clear copy, what price does it show for each banner?</label>
                 <div className="money"><span>₹</span><input id="rate" type="number" inputMode="decimal" min="1" step="any" required value={rate} onChange={(e) => setRate(e.target.value)} /></div>
-                <p className="hint">Can’t read it either? Ask the supplier. The order says ₹450, but the bill may differ.</p>
+                <p className="hint">The order says ₹450, but the bill may charge something else.</p>
                 <div className="actions">
                   <button className="primary">Check with this rate</button>
+                  <button type="button" className="plain" onClick={() => decide("copy", "Asked the supplier for a clearer copy", "asked")}>I don’t have one. Ask the supplier</button>
                   <button type="button" className="plain" onClick={() => hold("note")}>Keep on hold</button>
                 </div>
               </form>
@@ -190,7 +195,7 @@ export function BillReview({ bill }: { bill: Bill }) {
             <article className="doc" key={d.id}>
               <header><strong>{d.title}</strong><span>{d.date}</span></header>
               {d.rows.map((row) => (
-                <p key={row.id} id={`src-${row.id}`} className={`${cited === row.id ? "hit" : ""} ${focus.has(row.id) ? "focus" : ""} ${row.smudged ? "smudged" : ""}`}>{row.text}</p>
+                <p key={row.id} id={`src-${row.id}`} className={`${cited === row.id ? "hit" : ""} ${focus.has(row.id) ? "focus" : ""} ${row.smudged ? "smudged" : ""}`}>{row.text}{row.smudged && <small>Part of this scan is smudged</small>}</p>
               ))}
             </article>
           ))}
@@ -212,18 +217,25 @@ function CompareRow({ row, text, cite }: { row: Comparison; text: (id: string) =
       <small>{label}</small>
       {l === null ? <span>Nothing</span> : <>
         <span>{l.qty} × {l.rate === null ? "?" : rupees(l.rate)}</span>
+        <b>{l.rate === null ? "Can’t read" : `= ${rupees(l.qty * l.rate)}`}</b>
         {text(l.source)
           ? <button className="cite" title={text(l.source)} onClick={() => cite(l.source)}>{l.source}</button>
           : <small>{l.source}</small>}
       </>}
     </div>
   );
+  const { agreed: a, billed: b } = row;
+  const gap = a && b && a.qty === b.qty && a.rate !== null && b.rate !== null ? b.rate - a.rate : 0;
+  const sum = gap && a
+    ? `${rupees(Math.abs(gap))} ${gap > 0 ? "extra" : "less"} on each of ${a.qty} = ${rupees(Math.abs(gap) * a.qty)} ${gap > 0 ? "too much" : "too little"}`
+    : null;
   return (
     <div className={`row ${row.diff ? "bad" : ""}`}>
       <strong>{row.item}</strong>
       {side("Agreed", row.agreed)}
       {side("Billed", row.billed)}
       <Diff value={row.diff} />
+      {sum && <p className="sumline">{sum}</p>}
     </div>
   );
 }

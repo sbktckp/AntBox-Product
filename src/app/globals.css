@@ -173,3 +173,9 @@ body:has(.start) { background: var(--ink); }
   .start mark { background: linear-gradient(var(--mark), var(--mark)) no-repeat; }
 }
 @keyframes highlight { from { background-size: 0 100%; } to { background-size: 100% 100%; } }
+
+.row div > b { display: block; }
+.sumline { grid-column: 1 / -1; color: var(--amber); font-weight: 600; }
+.readable { list-style: none; margin: 0 0 16px; padding: 0; }
+.readable b { display: inline-block; min-width: 104px; }
+.doc p small { display: block; font-weight: 400; }

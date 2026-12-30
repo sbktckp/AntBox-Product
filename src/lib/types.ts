@@ -55,7 +55,7 @@ export type Review = {
   match?: PaidBill;
 };
 
-export type Outcome = "approved" | "returned" | "rejected" | "held";
+export type Outcome = "approved" | "returned" | "rejected" | "copy" | "held";
 
 /** kept: followed the suggestion. changed: overrode it. asked: the copilot had no suggestion. */
 export type LogKind = "kept" | "changed" | "asked" | "note" | "reopened";

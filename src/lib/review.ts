@@ -30,7 +30,7 @@ export function review(bill: Bill, paid: PaidBill[], fix: Correction = {}): Revi
       ...base,
       status: "unreadable",
       headline: "I can’t read this rate",
-      why: "The scan is smudged where the rate and total should be. I won’t guess an amount.",
+      why: "The scan is smudged, so the price and total are missing. I won’t guess them.",
       suggestion: "None. Asked for the rate",
     };
   }

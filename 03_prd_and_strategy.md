@@ -53,7 +53,7 @@ The decision log supports all three by keeping the evidence behind each choice.
 
 | Situation | UX pattern | Exact microcopy | Fallback | Signal captured |
 |---|---|---|---|---|
-| **Low confidence:** the rate on a scan is unreadable | Ask for the one missing field and show the smudged line | "I can't read this rate. The scan is smudged where the rate and total should be. I won't guess an amount." | Enter the rate or hold the bill | Rate entered, or held with a reason |
+| **Low confidence:** the rate on a scan is unreadable | Ask for the one missing field and show the smudged line | "I can't read this rate. The scan is smudged, so the price and total are missing. I won't guess them." | Enter the rate, ask the supplier for a clearer copy, or hold the bill | Rate entered, copy requested, or held with a reason |
 | **Sources conflict:** two approvals give different rates | Show both approvals and suggest neither | "The rates disagree. Two approvals give different rates for the same order. Which one covers this bill?" | Hold the bill while others move ahead | Approval chosen |
 | **User overrides the AI:** the reviewer says a higher amount was approved | Ask for a reason and keep the original suggestion | "Who approved the different amount?" | Reopen the bill, which clears the correction | Original suggestion, new decision and reason |
 | **High-stakes action:** approving above the reviewer's limit | Second confirmation that repeats the amount and supplier | "Approve ₹6,000 to Anand Furniture Hire? This is above your ₹5,000 limit. The copilot can't pay it." | Go back. A person still releases payment | Final approval and time |
