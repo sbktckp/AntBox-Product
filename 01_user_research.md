@@ -1,6 +1,6 @@
 # User research
 
-> **DRAFT. Not ready to submit.** The call dates and the TODO items below still need confirming.
+> **DRAFT.** One TODO is left: confirming the quotes with each person.
 
 **What I learned:** all three people keep the final decision for themselves. The costliest mistake anyone described was a wrong date that led to a double payment.
 
@@ -12,11 +12,13 @@
 | P2 | Business founder | Organising leads | 30 Dec 2026, 40 minutes |
 | P3 | Founder who manages events | Reading event files, checking vendor bills | 30 Dec 2026, 90 minutes |
 
-These were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All three agreed to be quoted anonymously. The quotes come from my typed notes, so any spelling mistakes are mine.
+These were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All three agreed to be quoted anonymously. I typed the quotes, so any spelling mistakes are mine.
+
+TODO: send each person their quotes and note here that they confirmed them.
 
 **How I know them:** P1 and P2 are family members, and P3 is a close friend. I chose people I could reach quickly who do this kind of work themselves.
 
-## Questions I asked
+## Topics I covered
 
 1. Which repetitive task did you last do yourself?
 2. When was a record, bill or detail wrong, and what did it cost you?
@@ -81,8 +83,6 @@ Each person also got one question about their own work.
 | Bills are compared with another record | P3 | Put the bill beside its reference |
 
 ## Assumptions invalidated
-
-TODO: keep a row only if you really believed it before these conversations.
 
 | What I believed before | What proved it wrong | What I changed |
 |---|---|---|
