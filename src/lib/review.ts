@@ -1,4 +1,4 @@
-import type { Bill, Correction, Line, LogEntry, PaidBill, Review } from "./types.ts";
+import type { Bill, Check, Comparison, Correction, Line, LogEntry, PaidBill, Review } from "./types.ts";
 
 export const rupees = (n: number) => "₹" + n.toLocaleString("en-IN");
 
@@ -112,3 +112,64 @@ export function trackRecord(log: LogEntry[]) {
   const count = (k: LogEntry["kind"]) => [...perBill.values()].filter((v) => v === k).length;
   return { kept: count("kept"), changed: count("changed"), asked: count("asked") };
 }
+
+/** Pairs each agreed line with the part of the bill that charges for it. */
+export function compare(r: Review): Comparison[] {
+  const row = (item: string, agreed: Line | null, billed: Line | null): Comparison => {
+    const amount = (l: Line | null) => (l === null ? 0 : l.rate === null ? null : l.qty * l.rate);
+    const a = amount(agreed);
+    const b = amount(billed);
+    return { item, agreed, billed, diff: a === null || b === null ? null : b - a };
+  };
+  if (r.billed.length !== 1) {
+    const n = Math.max(r.billed.length, r.expected.length);
+    return Array.from({ length: n }, (_, i) =>
+      row((r.expected[i] ?? r.billed[i]).item, r.expected[i] ?? null, r.billed[i] ?? null),
+    );
+  }
+  const [bill] = r.billed;
+  let left = bill.qty;
+  const rows = r.expected.map((e) => {
+    const qty = Math.min(left, e.qty);
+    left -= qty;
+    return row(e.item, e, qty ? { ...bill, qty } : null);
+  });
+  return left ? [...rows, row("Not on the order", null, { ...bill, qty: left })] : rows;
+}
+
+/** The three checks behind every suggestion, including the ones that couldn't be finished. */
+export function checks(bill: Bill, r: Review, fix: Correction = {}): Check[] {
+  const billedUnits = units(r.billed);
+  const known = r.billedTotal !== null && r.expectedTotal !== null;
+  const diff = known ? r.billedTotal! - r.expectedTotal! : 0;
+  return [
+    {
+      name: "Rate and total",
+      result: !known ? "unknown" : diff === 0 || fix.approvalReason ? "pass" : "fail",
+      detail: r.billedTotal === null ? "Can’t read the billed rate"
+        : r.expectedTotal === null ? "Two approvals disagree"
+        : diff === 0 ? "Match the agreed amount"
+        : fix.approvalReason ? "Difference approved by you"
+        : `${rupees(Math.abs(diff))} ${diff > 0 ? "too high" : "too low"}`,
+    },
+    {
+      name: "Delivery",
+      result: billedUnits > bill.received ? "fail" : "pass",
+      detail: `${bill.received} of ${billedUnits} received`,
+      source: bill.receiptSource,
+    },
+    {
+      name: "Earlier payment",
+      result: r.billedTotal === null ? "unknown" : r.match ? "fail" : "pass",
+      detail: r.billedTotal === null ? "Needs the total first"
+        : r.match ? `Same details paid on ${r.match.paidOn}`
+        : fix.distinctReason ? "Marked as a separate job by you" : "None found",
+      source: r.match?.id,
+    },
+  ];
+}
+
+/** Money the reviewer would lose by approving the bill as it stands. */
+export const atRisk = (r: Review) =>
+  r.status === "duplicate" ? r.billedTotal ?? 0
+    : r.status === "mismatch" ? Math.max(0, (r.billedTotal ?? 0) - (r.expectedTotal ?? 0)) : 0;

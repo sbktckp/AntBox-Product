@@ -4,7 +4,7 @@ A take-home assignment for the AntBox Product Intern role: why teams stop trusti
 
 **Persona:** finance and operations managers at small and mid-sized businesses who review vendor invoices.
 
-**Live demo:** TODO, add the link after deploying
+**Live demo:** https://antbox-product.vercel.app
 
 ## Documents
 

@@ -15,6 +15,14 @@ export function DecisionLog() {
       <h1>Decision log</h1>
       <div className="card record">
         <h2>{suggested ? `You kept ${t.kept} of ${suggested} suggestions` : "No suggestions judged yet"}</h2>
+        {suggested + t.asked > 0 && <>
+          <div className="bar" aria-hidden="true">
+            {(["kept", "changed", "asked"] as const).map((k) => t[k] > 0 && <span key={k} className={k} style={{ flexGrow: t[k] }} />)}
+          </div>
+          <ul className="legend">
+            <li className="kept">{t.kept} followed</li><li className="changed">{t.changed} changed</li><li className="asked">{t.asked} asked you</li>
+          </ul>
+        </>}
         <p>
           {t.asked > 0 && `On ${t.asked} ${t.asked === 1 ? "bill" : "bills"}, the copilot asked you instead of guessing. `}
           Corrections apply only to the bill you made them on. They never loosen a check.

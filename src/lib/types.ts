@@ -68,3 +68,7 @@ export type LogEntry = {
   kind: LogKind;
   reason?: string;
 };
+
+export type Comparison = { item: string; agreed: Line | null; billed: Line | null; diff: number | null };
+
+export type Check = { name: string; result: "pass" | "fail" | "unknown"; detail: string; source?: string };

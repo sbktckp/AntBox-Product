@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { bills, paidBills } from "@/lib/data";
-import { review, rupees } from "@/lib/review";
+import { atRisk, review, rupees } from "@/lib/review";
 import { useStore } from "@/lib/store";
 import { OUTCOME } from "./labels";
 
@@ -14,9 +14,19 @@ export function Queue() {
     { title: "Ready for approval", rows: rows.filter((x) => !x.done && x.r.status === "ready") },
     { title: "Decided", rows: rows.filter((x) => x.done) },
   ];
+  const open = rows.filter((x) => !x.done);
+  const risk = open.reduce((n, x) => n + atRisk(x.r), 0);
+  const first = open[0];
   return (
     <section>
-      <h1>Bills</h1>
+      <div className="queuehead">
+        <div>
+          <h1>{open.length ? `${open.length} ${open.length === 1 ? "bill" : "bills"} to decide` : "Every bill is decided"}</h1>
+          <p>{risk > 0 ? `${rupees(risk)} looks overcharged or already paid.` : open.length ? "No overcharges found in what’s left." : "Your decisions and reasons are in the log."}</p>
+        </div>
+        {first ? <Link className="primary" href={`/bill/${first.b.id}`}>Review next bill</Link> : <Link className="primary" href="/log">See the decision log</Link>}
+      </div>
+      <progress max={rows.length} value={rows.length - open.length} aria-label="Bills decided" />
       {groups.filter((g) => g.rows.length).map((g) => (
         <div key={g.title} className="group">
           <h2>{g.title} <span className="count">{g.rows.length}</span></h2>
