@@ -83,7 +83,7 @@ flowchart LR
 | File | What's inside | Status |
 |---|---|---|
 | [01 User research](01_user_research.md) | Who I spoke to, their words and what changed my mind | Complete |
-| [02 Competitive teardown](02_competitive_teardown.md) | Two real tools on the same two tasks | In progress |
+| [02 Competitive teardown](02_competitive_teardown.md) | Two real tools on the same two tasks | Complete |
 | [03 PRD and strategy](03_prd_and_strategy.md) | Three features, four cuts and the AI failure matrix | Complete |
 | [04 Usability and iteration](04_usability_and_iteration.md) | Tests with two people (stretch) | In progress |
 | [05 Metrics and experiment](05_metrics_and_experiment.md) | Five metrics, a ship-or-kill rule and a staged rollout | Complete |

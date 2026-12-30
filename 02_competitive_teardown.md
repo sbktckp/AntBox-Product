@@ -1,7 +1,5 @@
 # Competitive teardown
 
-> **DRAFT. Not ready to submit.** Run both tasks yourself, then replace every TODO.
-
 ## The two tasks
 
 The same made-up records go into both tools.
@@ -55,7 +53,15 @@ One states it as settled. The other tells the reviewer what could change the ans
 
 ### Task 1: find a rate error
 
-TODO
+I used the Helium model on its High setting.
+
+**What it got right:** it worked out ₹5,200, found the ₹800 overcharge and traced all of it to the original 80 chairs.
+
+**Where trust gets shaky:** the line with the right answer carries two more comparisons: 15.4% over the authorised total, and ₹2,000 or 50% above the original order. The ₹2,000 includes the 20 chairs that were approved, so it isn't money to dispute.
+
+**What slows the work:** I asked a yes-or-no question and got six steps of working first. The ₹800 only appears in step 6. As with ChatGPT, nothing links back to a document.
+
+![Gemini shows six calculation steps, with the 800 rupee overcharge in the last one](assets/teardown-gemini-task1.png)
 
 ### Task 2: handle missing evidence
 
@@ -73,7 +79,7 @@ I ran the same prompt twice.
 
 ## What this means for my design
 
-Both tools held every bill I tested. Finding the problem wasn't the weak point. **Showing what to check was.**
+Both tools found the problem in every test. Finding it wasn't the weak point. **Showing what to check was.**
 
 | What I saw | What my prototype does |
 |---|---|
