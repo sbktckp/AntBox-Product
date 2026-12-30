@@ -14,7 +14,7 @@
 
 These were phone calls that also covered other topics, so the lengths are for the whole call, not only the interview. All three agreed to be quoted anonymously. The quotes come from my typed notes, so any spelling mistakes are mine.
 
-TODO: say how you know each person, including any relatives or friends.
+**How I know them:** P1 and P2 are family members, and P3 is a close friend. I chose people I could reach quickly who do this kind of work themselves.
 
 ## Questions I asked
 
@@ -91,6 +91,7 @@ TODO: keep a row only if you really believed it before these conversations.
 
 ## Limits of this research
 
+- I know all three personally, so they may have been kinder or less critical than strangers would be. The next round should be with finance managers I don't know.
 - Three people is a small sample, and their answers were short.
 - None of them is a full-time finance manager. P2 talked about leads, not invoices.
 - P1 doesn't use AI at work, so their answer about trust is about what they would want, not what they have done.
