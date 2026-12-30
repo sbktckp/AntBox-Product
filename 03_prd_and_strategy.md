@@ -82,5 +82,6 @@ Matching the quantity alone would pass this bill. Checking the rate shows it is 
 
 ## Known limits
 
+- It doesn't check supplier names or GST numbers. P1 checks the GST number every time, so that's the first check I'd add next.
 - Duplicate detection compares supplier, order, date and amount. It misses a repeat bill if any of those change.
 - The prototype uses mocked document reading, so it says nothing about real extraction accuracy.
