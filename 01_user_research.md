@@ -15,7 +15,7 @@ The conversations with P1, P2 and P3 were phone calls that also covered other to
 
 I later sent P1, P2 and P3 a written summary of their answers, and all three confirmed it.
 
-**How I know them:** P1 and P2 are family members, and P3 is a close friend. P4 works in a business I run. I chose people I could reach quickly who do this kind of work themselves.
+**How I know them:** P1 and P2 are family members, and P3 is a close friend. P4 is a professional contact who works in a business I run. I chose people I could reach quickly who do this kind of work themselves.
 
 ## Topics I covered
 
