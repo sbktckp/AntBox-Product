@@ -1,67 +1,97 @@
 # User research
 
-> **DRAFT. Not ready to submit.** Every TODO needs a real answer from a real call. Remove this note when none are left.
+> **DRAFT. Not ready to submit.** When and how these answers were collected still needs confirming, along with the other TODO items below.
+
+**What I learned:** all three people keep the final decision for themselves. The costliest mistake anyone described was a wrong date that led to a double payment.
 
 ## Who I spoke to
 
-| ID | Role | Repetitive work discussed | Date and length |
+| ID | Role | Task discussed | Date, length and format |
 |---|---|---|---|
-| P1 | Former naval senior petty officer, now a regional security officer at a bank | Inventory records and daily logs | TODO |
-| P2 | Business founder | Lead generation | TODO |
-| P3 | Business founder | Event management | TODO |
+| P1 | Security operations professional | Filtering tenders, checking bills | TODO |
+| P2 | Business founder | Organising leads | TODO |
+| P3 | Founder who manages events | Reading event files, checking vendor bills | TODO |
 
-My notes from the first conversations were lost, so I called each person again. TODO: keep this sentence only if it is true.
+All three agreed to be quoted anonymously. Quotes keep their original wording and spelling.
 
 TODO: say how you know each person, including any relatives or friends.
 
 ## Questions I asked
 
-1. Which repetitive task did you last handle yourself? Take me through it.
-2. When was a record wrong or incomplete? How did you find out, and what did it cost you?
-3. What do you always check again, and why?
-4. Have you used AI for work? What did you still check yourself?
-5. What would you need to see before accepting an answer the AI had prepared?
+1. Which repetitive task did you last do yourself?
+2. When was a record, bill or detail wrong, and what did it cost you?
+3. What do you always double-check, and why?
+4. Have you used AI for work, and what did you still check yourself?
+5. What would you need to see before trusting an answer AI prepared, and what would you never let it do alone?
+6. Can I quote you anonymously?
 
-TODO: change this list to match what you really asked.
+Each person also got one question about their own work.
 
-## P1
+## P1: security operations professional
 
-**Last time they did the task:** TODO
+| Topic | Exact words |
+|---|---|
+| Last repetitive task | "tender filtering" |
+| A mistake and its cost | "a security logistics bill costed time" |
+| Always double-checks | "gst no. and final calculations cause there can be an error in them" |
+| AI at work | "no" |
+| Trust and limits | "calculations and logic and never let it pay or ask someone payment without approval" |
+| When records disagree, follows | "records" |
 
-**Exact quotes:** TODO
+**Pain points:** a bill problem cost time, and GST numbers and totals need checking every time.
 
-**Pain points:** TODO
+**Not known:** what was wrong with the logistics bill, or how much time it took.
 
-**AI use, or none:** TODO
+## P2: business founder
 
-## P2
+| Topic | Exact words |
+|---|---|
+| Last repetitive task | "lead organisation and warehousing" |
+| A mistake and its cost | "cal error and formal detail errors" |
+| Always double-checks | "data accuracy" |
+| AI at work | "yes sometimes" |
+| Trust and limits | "how fast and reiable it is never let it take the final call" |
+| Telling a real lead from a repeat | "by using anti redundancy practices in crm" |
 
-**Last time they did the task:** TODO
+**Pain points:** calculation and detail errors, and repeated records.
 
-**Exact quotes:** TODO
+**Not known:** what the errors cost, or which details reveal a repeat.
 
-**Pain points:** TODO
+## P3: founder who manages events
 
-**AI use, or none:** TODO
+| Topic | Exact words |
+|---|---|
+| Last repetitive task | "read event files" |
+| A mistake and its cost | "dates on it it costed souble payments" |
+| Always double-checks | "authentication of invoice" |
+| AI at work | "yes i just check the final result" |
+| Trust and limits | "i would never give it full access of systems and db" |
+| Checking a vendor bill | "with a reference bill and ecpected budget of an event" |
 
-## P3
+**Pain points:** a date error led to paying twice, and every invoice has to be checked for authenticity.
 
-**Last time they did the task:** TODO
+**Not known:** the amount, and how the second payment was discovered.
 
-**Exact quotes:** TODO
+## What I heard more than once
 
-**Pain points:** TODO
-
-**AI use, or none:** TODO
+| Pattern | Who | What it means for the product |
+|---|---|---|
+| A person keeps control | P1, P2, P3 | The copilot suggests. It never pays or makes the final decision |
+| Calculations go wrong | P1, P2 | Show the sum behind every total |
+| Bills are compared with another record | P3 | Put the bill beside its reference |
 
 ## Assumptions invalidated
 
-| What I believed before | What someone said that proved it wrong | What I changed |
+TODO: keep a row only if you really believed it before these conversations.
+
+| What I believed before | What proved it wrong | What I changed |
 |---|---|---|
-| TODO | TODO | TODO |
-| TODO | TODO | TODO |
+| If AI is fast and reliable, people will let it decide | P2 wants it fast and reliable but would "never let it take the final call" | A person approves every bill |
+| Someone who already uses AI at work will connect it to their systems | P3 uses AI but "would never give it full access of systems and db" | The copilot works from selected files, with no system connection |
 
 ## Limits of this research
 
-- Three people is a small sample.
-- None of them is a full-time finance manager. TODO: confirm, and say who does review vendor bills.
+- Three people is a small sample, and their answers were short.
+- None of them is a full-time finance manager. P2 talked about leads, not invoices.
+- P1 doesn't use AI at work, so their answer about trust is about what they would want, not what they have done.
+- Nobody was asked why people stop using an AI tool by Week 3. That link is still a hypothesis.
